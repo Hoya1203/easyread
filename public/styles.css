@@ -232,6 +232,9 @@ button { font-family: inherit; }
   box-shadow: var(--shadow);
   position: sticky;
   top: 66px;
+  max-height: calc(100vh - 82px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .samples-label,
@@ -816,7 +819,7 @@ footer {
 @media (max-width: 1020px) {
   .intro { grid-template-columns: 1fr; gap: 16px; align-items: start; }
   .desk { grid-template-columns: 1fr; }
-  .doc-panel { position: static; }
+  .doc-panel { position: static; max-height: none; overflow: visible; }
   .how-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

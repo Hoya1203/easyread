@@ -1,8 +1,9 @@
 # EasyRead — official documents, in plain language
 
 **Live app:** https://easyread-5v2.pages.dev
-**Demo video:** (link in the Devpost submission)
+**Demo video:** https://youtu.be/cl2WZfGTq98 (3:27, English narration, unlisted)
 **Hackathon:** [12 days of AI](https://12-days-of-ai.devpost.com/) · Category: **AI for People (Health, Science & Accessibility)** · submitted 2026-12-25
+**Devpost:** https://devpost.com/software/easyread-plain-language-for-official-documents
 
 EasyRead is a plain-language checker for official documents. Paste a notice, a privacy policy or an insurance
 clause — in **English or Korean** — and EasyRead scores every sentence for reading difficulty, shows *why* the

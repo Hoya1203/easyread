@@ -1,0 +1,102 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "footer": "EasyRead · 12 days of AI · AI for People (accessibility) · easyread-5v2.pages.dev · github.com/Hoya1203/easyread",
+  "scenes": [
+    {
+      "id": "s1",
+      "kicker": "12 DAYS OF AI · AI FOR PEOPLE — ACCESSIBILITY",
+      "title": "EasyRead — official documents, in plain language",
+      "caption": "Paste a notice, policy or insurance clause → sentence scores, explanations, plain rewrites — your browser",
+      "image": "shots/s1-hero.png",
+      "zoom": "in",
+      "text": "Every week, people sign leases, insurance policies and benefit notices they only half understand. This is EasyRead: a plain-language checker that works sentence by sentence, in English and in Korean — right inside your browser."
+    },
+    {
+      "id": "s2",
+      "kicker": "01 · THE PROBLEM",
+      "title": "One sentence, 28 words, five legal phrases",
+      "caption": "“Pursuant to Section 14.2 … shall be submitted no later than December 31, 2026.” — a simple rule, buried",
+      "image": "shots/s2-notice.png",
+      "zoom": "out",
+      "text": "Look at this typical city notice: twenty-eight words, five pieces of legal wording, and a very simple rule buried inside. If you qualify, apply by December 31. But older adults, new immigrants and students on their first lease have to decode the sentence first."
+    },
+    {
+      "id": "s3",
+      "kicker": "02 · THE SCORE",
+      "title": "Every sentence gets a difficulty score, 0–100",
+      "caption": "Logistic regression · 8 features · length-weighted document score · 98.1 = Very hard",
+      "image": "shots/s3-score.png",
+      "zoom": "in",
+      "text": "EasyRead scores every sentence from zero to one hundred: the chance that the sentence uses hard official wording. This notice opens at ninety-eight — very hard. Length-weighted, the whole document scores ninety-eight point one, and under every sentence sits a plainer version with the changes highlighted."
+    },
+    {
+      "id": "s4",
+      "kicker": "03 · EXPLAINABLE BY DESIGN",
+      "title": "Open “Why this score?” — see what made it hard",
+      "caption": "Per-feature contribution in logit points: legal wording, complex clauses, noun-heavy wording, long words …",
+      "clip": "clips/s4-why.webm",
+      "text": "Open why this score, and nothing is a black box. Each of the eight features contributes in logit points: legal wording pushes the sentence up the most, then complex clauses, noun-heavy wording and long words. It's a small logistic regression trained on sixty official-to-plain sentence pairs — a hundred and twenty sentences in English and Korean."
+    },
+    {
+      "id": "s5",
+      "kicker": "04 · THE PLAIN VERSION",
+      "title": "A plainer rewrite — with every rule listed",
+      "caption": "shall → must · pursuant to → under · no later than → by · are hereby advised that → should know that",
+      "clip": "clips/s5-plain.webm",
+      "text": "Every suggestion lists the rules that fired. Pursuant to becomes under, shall becomes must, no later than becomes by, and long sentences are split where it is safe. The Plain version button shows the whole rewritten document, and re-scores it: ninety-eight, down to fifty-seven. Copy it, or download it as a text file."
+    },
+    {
+      "id": "s6",
+      "kicker": "05 · GLOSSARY TOOLTIPS",
+      "title": "Tap any dotted term for a plain word and a reason",
+      "caption": "≈140 terms in English and Korean · longest match wins · Korean terms explained in English and Korean",
+      "image": "shots/s6-tooltip.png",
+      "zoom": "out",
+      "text": "Dotted terms are a glossary of about a hundred and forty difficult words and phrases. Tap one for a plain word and a one-line reason — what pursuant to really means, or why a stiff Korean request should simply become ha-se-yo."
+    },
+    {
+      "id": "s7",
+      "kicker": "06 · KOREAN OFFICIALESE",
+      "title": "The same model reads Korean notices, too",
+      "caption": "District-office heating-bill notice: 98.3 Very hard → 33.2 Mostly clear · built-in English translations",
+      "clip": "clips/s7-korean.webm",
+      "text": "Korean official documents pile up the same habits: stiff request formulas, case endings, Sino-Korean terms. The same model scores a district office heating-bill notice at ninety-eight point three, and rewrites it to thirty-three. English translations are built into the demo, so anyone can check the meaning is the same."
+    },
+    {
+      "id": "s8",
+      "kicker": "07 · LISTEN · COPY · PRIVACY",
+      "title": "Read aloud, copy, download — and nothing leaves your browser",
+      "caption": "Browser SpeechSynthesis · clipboard · .txt export · no account, no API keys · zero third-party requests",
+      "image": "shots/s8-read.png",
+      "zoom": "in",
+      "text": "Hit read aloud and the browser's own speech engine reads the plain version at your pace. Copy it, or download it as a text file. Everything runs on your device: no account, no API keys, no server — and the test suite checks there are zero third-party network requests."
+    },
+    {
+      "id": "s9",
+      "kicker": "08 · MODEL CARD",
+      "title": "A model card with real numbers — and real limits",
+      "caption": "120 sentences · 5-fold grouped CV: 96.7% accuracy, AUC 0.989 · 60/60 pairs ordered · probe 16/16",
+      "image": "shots/s9-model.png",
+      "zoom": "out",
+      "text": "Every weight and every limitation is on a public model card. Five-fold cross-validation: ninety-six point seven percent accuracy and an area under the curve of zero point nine eight nine, with every hard sentence ordered above its own plain rewrite. Sixteen held-out probe sentences: sixteen correct. The limits are written down too: a small, single-author dataset, and rule-based rewrites that deserve a human pass."
+    },
+    {
+      "id": "s10",
+      "kicker": "09 · UNDER THE HOOD",
+      "title": "81 unit tests · 82 browser checks · MIT-licensed source",
+      "caption": "node --test · Playwright on the live URL · zero console errors · zero third-party requests",
+      "image": "shots/s10-tests.png",
+      "zoom": "out",
+      "text": "Under the hood it is plain JavaScript with no dependencies: eighty-one unit tests, and eighty-two browser checks against the live site, including a phone layout and a same-origin network audit. The source is MIT licensed on GitHub."
+    },
+    {
+      "id": "s11",
+      "kicker": "12 DAYS OF AI · AI FOR PEOPLE",
+      "title": "EasyRead — official documents, in plain language",
+      "caption": "Live: easyread-5v2.pages.dev · Code: github.com/Hoya1203/easyread · MIT licence",
+      "image": "shots/s1-hero.png",
+      "zoom": "out",
+      "text": "EasyRead is live at easyread-5v2 dot pages dot dev, and the code is open on GitHub. Official documents, in plain language, for the people who have to sign them. Thank you for watching."
+    }
+  ]
+}
