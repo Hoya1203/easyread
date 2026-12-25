@@ -1,0 +1,120 @@
+{"id": "en01-hard", "pair": "en01", "lang": "en", "label": 1, "text": "Pursuant to Section 14.2 of the Municipal Assistance Ordinance, eligible residents shall submit applications no later than December 31, 2026."}
+{"id": "en01-plain", "pair": "en01", "lang": "en", "label": 0, "text": "Under Section 14.2 of the city rules, you can apply by December 31, 2026 if you qualify."}
+{"id": "en02-hard", "pair": "en02", "lang": "en", "label": 1, "text": "Your personal data may be processed and disclosed to third parties for the purpose of providing services in accordance with applicable law."}
+{"id": "en02-plain", "pair": "en02", "lang": "en", "label": 0, "text": "We may use your personal data and share it with other companies to give you our services, as the law requires."}
+{"id": "en03-hard", "pair": "en03", "lang": "en", "label": 1, "text": "Notwithstanding any provision herein to the contrary, the insured shall be entitled to reimbursement of expenses incurred subsequent to the effective date of coverage."}
+{"id": "en03-plain", "pair": "en03", "lang": "en", "label": 0, "text": "Even if this policy says something else, you can get your money back for costs you paid after your coverage starts."}
+{"id": "en04-hard", "pair": "en04", "lang": "en", "label": 1, "text": "You shall not utilize the service for any commercial purpose without prior written consent, and any violation shall result in immediate termination of this agreement."}
+{"id": "en04-plain", "pair": "en04", "lang": "en", "label": 0, "text": "You must not use the service to make money unless we agree in writing first. If you break this rule, we will end your account right away."}
+{"id": "en05-hard", "pair": "en05", "lang": "en", "label": 1, "text": "The tenant is required to provide written notification prior to the expiration of the lease in the event that the tenant intends to vacate the premises."}
+{"id": "en05-plain", "pair": "en05", "lang": "en", "label": 0, "text": "If you plan to move out, you must tell the landlord in writing before your lease ends."}
+{"id": "en06-hard", "pair": "en06", "lang": "en", "label": 1, "text": "Applicants who fail to furnish documentation evidencing household income within thirty (30) days of the date of application shall be deemed ineligible for assistance."}
+{"id": "en06-plain", "pair": "en06", "lang": "en", "label": 0, "text": "If you do not send papers showing your household income within 30 days of applying, you will not be able to get help."}
+{"id": "en07-hard", "pair": "en07", "lang": "en", "label": 1, "text": "An additional fee in the amount of $25 will be imposed in the event that a payment is returned due to insufficient funds."}
+{"id": "en07-plain", "pair": "en07", "lang": "en", "label": 0, "text": "If your payment fails because your account does not have enough money, we will charge you $25 more."}
+{"id": "en08-hard", "pair": "en08", "lang": "en", "label": 1, "text": "It is recommended that individuals experiencing symptoms persisting for a period exceeding seven (7) days seek evaluation by a licensed medical practitioner."}
+{"id": "en08-plain", "pair": "en08", "lang": "en", "label": 0, "text": "If your symptoms last more than 7 days, it is a good idea to see a doctor."}
+{"id": "en09-hard", "pair": "en09", "lang": "en", "label": 1, "text": "Employees are hereby advised that requests for leave of absence must be submitted to the Department of Human Resources at least fourteen (14) days prior to the commencement of such leave."}
+{"id": "en09-plain", "pair": "en09", "lang": "en", "label": 0, "text": "You must send your time-off request to Human Resources at least 14 days before your leave starts."}
+{"id": "en10-hard", "pair": "en10", "lang": "en", "label": 1, "text": "Only those candidates who have successfully completed all required coursework and whose cumulative grade point average is not less than 3.0 shall be considered eligible for the scholarship."}
+{"id": "en10-plain", "pair": "en10", "lang": "en", "label": 0, "text": "You can get the scholarship if you finished all your required classes and your overall grade average is at least 3.0."}
+{"id": "en11-hard", "pair": "en11", "lang": "en", "label": 1, "text": "The manufacturer warrants that the product shall be free from defects in materials and workmanship for a period of twelve (12) months from the date of purchase; provided, however, that this warranty shall not apply to damage arising from misuse."}
+{"id": "en11-plain", "pair": "en11", "lang": "en", "label": 0, "text": "The maker promises the product has no defects for 12 months after you buy it. This promise does not cover damage caused by using the product the wrong way."}
+{"id": "en12-hard", "pair": "en12", "lang": "en", "label": 1, "text": "Any individual who wishes to undertake construction activities within the designated historic district is required to obtain a permit from the Commission prior to commencing work."}
+{"id": "en12-plain", "pair": "en12", "lang": "en", "label": 0, "text": "If you want to build anything in the historic district, you need to get a permit from the Commission before you start."}
+{"id": "en13-hard", "pair": "en13", "lang": "en", "label": 1, "text": "The aforementioned records shall be retained and made available for inspection upon written request submitted in accordance with the procedures set forth herein."}
+{"id": "en13-plain", "pair": "en13", "lang": "en", "label": 0, "text": "We will keep these records and show them to you if you ask in writing, following the steps below."}
+{"id": "en14-hard", "pair": "en14", "lang": "en", "label": 1, "text": "In the event of nonpayment, the utility provider may discontinue service without further notification and may be subject to reconnection fees upon subsequent restoration of service."}
+{"id": "en14-plain", "pair": "en14", "lang": "en", "label": 0, "text": "If you do not pay your bill, the utility company can stop your service without warning. You will then have to pay a fee to turn it back on."}
+{"id": "en15-hard", "pair": "en15", "lang": "en", "label": 1, "text": "The Contractor shall indemnify and hold harmless the City from and against any and all liability, damages, or claims arising out of the performance of this Agreement."}
+{"id": "en15-plain", "pair": "en15", "lang": "en", "label": 0, "text": "The contractor must pay back the City for any losses, damage, or claims that come from the work done under this contract."}
+{"id": "en16-hard", "pair": "en16", "lang": "en", "label": 1, "text": "You may withdraw your consent at any time; in the event that you do so, we will cease processing your personal information within a reasonable period subsequent to receipt of your request."}
+{"id": "en16-plain", "pair": "en16", "lang": "en", "label": 0, "text": "You can change your mind at any time. If you do, we will stop using your personal information soon after we get your request."}
+{"id": "en17-hard", "pair": "en17", "lang": "en", "label": 1, "text": "Students found to be in violation of the academic integrity policy may be subject to disciplinary action, including but not limited to suspension or expulsion."}
+{"id": "en17-plain", "pair": "en17", "lang": "en", "label": 0, "text": "A student who breaks the academic honesty rules may be punished. This can include suspension or being expelled from school."}
+{"id": "en18-hard", "pair": "en18", "lang": "en", "label": 1, "text": "Claims for reimbursement must be submitted together with documentation evidencing the nature of the loss within ninety (90) days subsequent to the date on which the loss occurred."}
+{"id": "en18-plain", "pair": "en18", "lang": "en", "label": 0, "text": "You must send your claim with papers showing what you lost within 90 days after the loss happened."}
+{"id": "en19-hard", "pair": "en19", "lang": "en", "label": 1, "text": "We reserve the right to modify these Terms at our sole discretion; such modifications shall become effective upon posting and your continued utilization of the Service constitutes acceptance thereof."}
+{"id": "en19-plain", "pair": "en19", "lang": "en", "label": 0, "text": "We can change these rules whenever we choose. The new rules start when we post them, and if you keep using the app, you accept them."}
+{"id": "en20-hard", "pair": "en20", "lang": "en", "label": 1, "text": "Taxpayers whose reported income is determined to be inaccurate may be assessed penalties and interest in accordance with the provisions of the Revenue Code."}
+{"id": "en20-plain", "pair": "en20", "lang": "en", "label": 0, "text": "If the income you reported turns out to be wrong, we may charge you a fine and interest, as the tax law says."}
+{"id": "en21-hard", "pair": "en21", "lang": "en", "label": 1, "text": "Priority consideration shall be given to applicants for whom the provision of housing assistance is deemed necessary on the basis of disability status or advanced age."}
+{"id": "en21-plain", "pair": "en21", "lang": "en", "label": 0, "text": "We will give priority to people who need housing help most because of a disability or old age."}
+{"id": "en22-hard", "pair": "en22", "lang": "en", "label": 1, "text": "This policy does not provide coverage for losses occasioned by or resulting from intentional acts committed by the insured or any individual residing in the household."}
+{"id": "en22-plain", "pair": "en22", "lang": "en", "label": 0, "text": "This policy will not pay for damage that you or anyone living in your home caused on purpose."}
+{"id": "en23-hard", "pair": "en23", "lang": "en", "label": 1, "text": "We retain personal data only for as long as is necessary to fulfill the purposes for which it was collected, unless a longer retention period is required by applicable statutory obligations."}
+{"id": "en23-plain", "pair": "en23", "lang": "en", "label": 0, "text": "We keep your personal data only as long as we need it for the reason we collected it, unless the law says we must keep it longer."}
+{"id": "en24-hard", "pair": "en24", "lang": "en", "label": 1, "text": "Vehicles parked in violation of the aforementioned restrictions shall be subject to towing at the owner's expense, and no liability shall be assumed by the property owner for any damage thereto."}
+{"id": "en24-plain", "pair": "en24", "lang": "en", "label": 0, "text": "If you park where you are not allowed to, we may tow your car and you will have to pay for it. The property owner is not responsible if your car gets damaged."}
+{"id": "en25-hard", "pair": "en25", "lang": "en", "label": 1, "text": "Consent to the proposed treatment may be withdrawn by the patient at any time prior to the commencement of the procedure without affecting the patient's entitlement to future care."}
+{"id": "en25-plain", "pair": "en25", "lang": "en", "label": 0, "text": "You can say no to the treatment at any time before it starts. This will not affect your right to get care later."}
+{"id": "en26-hard", "pair": "en26", "lang": "en", "label": 1, "text": "Recipients of financial assistance are obligated to notify the agency immediately in the event of any change in household income, composition, or residence."}
+{"id": "en26-plain", "pair": "en26", "lang": "en", "label": 0, "text": "If your household income, who lives with you, or your address changes, you must tell the agency right away."}
+{"id": "en27-hard", "pair": "en27", "lang": "en", "label": 1, "text": "Refunds are not available for purchases made during promotional periods; however, store credit may be issued at the discretion of management for items returned within fourteen (14) days."}
+{"id": "en27-plain", "pair": "en27", "lang": "en", "label": 0, "text": "You cannot get money back for sale items. But if you return something within 14 days, a manager may give you store credit."}
+{"id": "en28-hard", "pair": "en28", "lang": "en", "label": 1, "text": "Data subjects shall have the right to request access to, rectification of, or erasure of their personal information and to lodge a complaint with the supervisory authority."}
+{"id": "en28-plain", "pair": "en28", "lang": "en", "label": 0, "text": "You can ask to see, fix, or delete your personal information, and you can complain to the privacy regulator."}
+{"id": "en29-hard", "pair": "en29", "lang": "en", "label": 1, "text": "Notice is hereby given that the City Council will conduct a public hearing concerning the proposed amendment on January 12, 2027, at which time all interested persons will be heard."}
+{"id": "en29-plain", "pair": "en29", "lang": "en", "label": 0, "text": "The City Council will hold a public meeting about the proposed change on January 12, 2027. Anyone who is interested can speak there."}
+{"id": "en30-hard", "pair": "en30", "lang": "en", "label": 1, "text": "Failure to comply with the requirements set forth herein may result in the suspension of benefits and referral of the matter to appropriate authorities."}
+{"id": "en30-plain", "pair": "en30", "lang": "en", "label": 0, "text": "If you do not follow these rules, we may stop your benefits and report the matter to the right agency."}
+{"id": "ko01-hard", "pair": "ko01", "lang": "ko", "label": 1, "text": "귀하의 가구가 난방비 지원 대상에 해당하는 경우, 2026년 12월 31일까지 신청서 및 주민등록등본을 제출하여 주시기 바랍니다."}
+{"id": "ko01-plain", "pair": "ko01", "lang": "ko", "label": 0, "text": "난방비 지원을 받을 수 있다면 2026년 12월 31일까지 신청서와 주소가 적힌 공식 서류를 내 주세요."}
+{"id": "ko02-hard", "pair": "ko02", "lang": "ko", "label": 1, "text": "본 계약은 보험계약자가 보험료를 납부할 것을 조건으로 하며, 피보험자가 질병 또는 상해로 인하여 입원 또는 통원 치료를 받은 경우 보험금이 지급됩니다."}
+{"id": "ko02-plain", "pair": "ko02", "lang": "ko", "label": 0, "text": "이 계약은 보험에 든 사람이 돈을 내야 하는 조건입니다. 보험으로 보호받는 사람이 병이나 다쳐서 병원에 입원하거나 통원하면 보험금을 받을 수 있습니다."}
+{"id": "ko03-hard", "pair": "ko03", "lang": "ko", "label": 1, "text": "민원인이 신청서를 제출하여야 할 경우에는 신분증을 지참하시기 바랍니다."}
+{"id": "ko03-plain", "pair": "ko03", "lang": "ko", "label": 0, "text": "민원을 넣으려면 신분증을 가져오세요."}
+{"id": "ko04-hard", "pair": "ko04", "lang": "ko", "label": 1, "text": "추가 정보가 필요한 경우에는 담당 부서로 문의하시기 바랍니다."}
+{"id": "ko04-plain", "pair": "ko04", "lang": "ko", "label": 0, "text": "더 알아볼 내용이 있으면 담당 부서에 물어보세요."}
+{"id": "ko05-hard", "pair": "ko05", "lang": "ko", "label": 1, "text": "지원금은 수령인의 통장으로 지급되며, 수령인이 사망한 경우에는 유족이 청구권을 행사할 수 있습니다."}
+{"id": "ko05-plain", "pair": "ko05", "lang": "ko", "label": 0, "text": "지원금은 받는 사람의 통장으로 나옵니다. 받는 사람이 세상을 떠나면 가족이 대신 받을 수 있습니다."}
+{"id": "ko06-hard", "pair": "ko06", "lang": "ko", "label": 1, "text": "이용자는 계약을 해지하고자 하는 경우에는 해지일로부터 30일 전까지 서면으로 통지하여야 합니다."}
+{"id": "ko06-plain", "pair": "ko06", "lang": "ko", "label": 0, "text": "이용을 그만두려면 그만두기 30일 전까지 편지로 알려야 합니다."}
+{"id": "ko07-hard", "pair": "ko07", "lang": "ko", "label": 1, "text": "회사는 정보주체의 개인정보를 수집 목적에 필요한 범위에서 처리하며, 제3자에게 제공하고자 하는 경우에는 사전에 동의를 받습니다."}
+{"id": "ko07-plain", "pair": "ko07", "lang": "ko", "label": 0, "text": "우리 회사는 필요한 만큼만 개인정보를 쓰고, 다른 회사에 넘겨줄 때는 미리 동의를 받습니다."}
+{"id": "ko08-hard", "pair": "ko08", "lang": "ko", "label": 1, "text": "전입신고는 이사한 날로부터 14일 이내에 신고하여야 하며, 기한 내에 신고하지 않은 경우에는 과태료가 부과됩니다."}
+{"id": "ko08-plain", "pair": "ko08", "lang": "ko", "label": 0, "text": "이사를 가면 14일 안에 전입신고를 해야 합니다. 정한 날까지 신고하지 않으면 벌금을 내야 합니다."}
+{"id": "ko09-hard", "pair": "ko09", "lang": "ko", "label": 1, "text": "신청 자격은 공고일 기준으로 해당 지역에 주민등록이 되어 있는 자로서 연령이 만 19세 이상 34세 이하인 사람으로 한다."}
+{"id": "ko09-plain", "pair": "ko09", "lang": "ko", "label": 0, "text": "신청할 수 있는 사람은 공고가 난 날에 그 지역에 살고 있고 나이가 19세에서 34세 사이인 사람입니다."}
+{"id": "ko10-hard", "pair": "ko10", "lang": "ko", "label": 1, "text": "수급자가 주소를 변경한 경우에는 변경일로부터 30일 이내에 행정복지센터에 신고하여야 합니다."}
+{"id": "ko10-plain", "pair": "ko10", "lang": "ko", "label": 0, "text": "받는 사람이 이사를 가면 이사한 날부터 30일 안에 주민센터에 알려야 합니다."}
+{"id": "ko11-hard", "pair": "ko11", "lang": "ko", "label": 1, "text": "보험금을 청구하고자 하는 경우에는 진료비 영수증 및 진단서를 첨부하여 회사에 제출하여야 합니다."}
+{"id": "ko11-plain", "pair": "ko11", "lang": "ko", "label": 0, "text": "보험금을 받으려면 병원비 영수증과 진단서를 붙여서 회사에 내야 합니다."}
+{"id": "ko12-hard", "pair": "ko12", "lang": "ko", "label": 1, "text": "다만, 고의 또는 중대한 과실로 인하여 발생한 손해에 대하여는 보험금을 지급하지 않을 수 있습니다."}
+{"id": "ko12-plain", "pair": "ko12", "lang": "ko", "label": 0, "text": "하지만 일부러 하거나 큰 실수로 생긴 피해에는 보험금을 주지 않을 수 있습니다."}
+{"id": "ko13-hard", "pair": "ko13", "lang": "ko", "label": 1, "text": "허위 또는 부정한 방법으로 지원금을 수령한 경우에는 지급된 금액을 환수하고 형사고발을 할 수 있습니다."}
+{"id": "ko13-plain", "pair": "ko13", "lang": "ko", "label": 0, "text": "거짓이나 다른 방법으로 지원금을 받으면 받은 돈을 다시 돌려줘야 하고, 경찰에 신고할 수 있습니다."}
+{"id": "ko14-hard", "pair": "ko14", "lang": "ko", "label": 1, "text": "본 수영장을 이용하고자 하는 자는 수건 및 수영모를 구비하여 입장하여야 하며, 미성년자는 보호자의 동의서를 제출하여야 합니다."}
+{"id": "ko14-plain", "pair": "ko14", "lang": "ko", "label": 0, "text": "수영장에 들어가려면 수건과 수영모를 준비해야 합니다. 19세 미만은 부모님의 동의서를 내야 합니다."}
+{"id": "ko15-hard", "pair": "ko15", "lang": "ko", "label": 1, "text": "영업자는 관련 법령을 위반할 경우 행정처분을 받을 수 있으며, 이에 불복하고자 하는 경우에는 처분을 받은 날부터 90일 이내에 이의를 제기할 수 있습니다."}
+{"id": "ko15-plain", "pair": "ko15", "lang": "ko", "label": 0, "text": "가게 주인이 법을 어기면 행정처분을 받을 수 있습니다. 이에 동의하지 않으면 처분을 받은 날부터 90일 안에 이의를 제기할 수 있습니다."}
+{"id": "ko16-hard", "pair": "ko16", "lang": "ko", "label": 1, "text": "납세의무자는 과세표준이 확정된 날로부터 30일 이내에 해당 세금을 납부하여야 하며, 기한 내에 납부하지 않은 경우에는 가산세가 부과됩니다."}
+{"id": "ko16-plain", "pair": "ko16", "lang": "ko", "label": 0, "text": "세금을 내야 하는 사람은 기준이 정해진 날부터 30일 안에 그 세금을 내야 합니다. 정한 날까지 내지 않으면 추가 세금을 내야 합니다."}
+{"id": "ko17-hard", "pair": "ko17", "lang": "ko", "label": 1, "text": "보조금의 교부 목적 외로 사용한 경우에는 교부 결정을 취소하고 지급된 보조금의 전부 또는 일부를 반환하게 할 수 있습니다."}
+{"id": "ko17-plain", "pair": "ko17", "lang": "ko", "label": 0, "text": "받은 돈을 정해진 목적이 아닌 곳에 쓰면 지원을 취소하고 받은 돈을 모두 또는 일부 돌려받을 수 있습니다."}
+{"id": "ko18-hard", "pair": "ko18", "lang": "ko", "label": 1, "text": "학생이 학칙을 위반한 경우에는 지도교사의 지도를 받아야 하며, 반복적으로 위반할 경우에는 징계위원회에 회부됩니다."}
+{"id": "ko18-plain", "pair": "ko18", "lang": "ko", "label": 0, "text": "학생이 학교 규칙을 어기면 선생님의 지도를 받아야 합니다. 여러 번 어기면 징계위원회에서 다룹니다."}
+{"id": "ko19-hard", "pair": "ko19", "lang": "ko", "label": 1, "text": "임차인은 임대차계약 기간이 만료되기 2개월 전까지 임대인에게 재계약 의사를 통지하여야 하며, 통지하지 않은 경우에는 계약이 갱신되는 것으로 본다."}
+{"id": "ko19-plain", "pair": "ko19", "lang": "ko", "label": 0, "text": "세입자는 계약이 끝나기 2개월 전까지 집주인에게 다시 계약할지 알려야 합니다. 알리지 않으면 계약이 자동으로 연장됩니다."}
+{"id": "ko20-hard", "pair": "ko20", "lang": "ko", "label": 1, "text": "지원자가 제출한 서류에 허위 사실이 확인된 경우에는 채용을 취소하며, 향후 3년간 당사 채용에 지원할 수 없습니다."}
+{"id": "ko20-plain", "pair": "ko20", "lang": "ko", "label": 0, "text": "지원한 사람이 낸 서류가 거짓으로 확인되면 뽑지 않습니다. 그리고 3년 동안 우리 회사에 다시 지원할 수 없습니다."}
+{"id": "ko21-hard", "pair": "ko21", "lang": "ko", "label": 1, "text": "진료 예약을 취소하고자 하는 경우에는 예약일 전일 오후 6시까지 병원으로 연락하시기 바랍니다."}
+{"id": "ko21-plain", "pair": "ko21", "lang": "ko", "label": 0, "text": "진료 예약을 취소하려면 예약한 날 전날 오후 6시까지 병원에 연락 주세요."}
+{"id": "ko22-hard", "pair": "ko22", "lang": "ko", "label": 1, "text": "구매일로부터 7일이 경과한 경우에는 단순 변심에 의한 환불이 불가합니다."}
+{"id": "ko22-plain", "pair": "ko22", "lang": "ko", "label": 0, "text": "산 날부터 7일이 지나면 마음이 바뀌어도 돈을 돌려받을 수 없습니다."}
+{"id": "ko23-hard", "pair": "ko23", "lang": "ko", "label": 1, "text": "주차 금지 구역에 주차한 차량은 견인될 수 있으며, 차주는 견인료 및 보관료를 납부하여야 합니다."}
+{"id": "ko23-plain", "pair": "ko23", "lang": "ko", "label": 0, "text": "주차하면 안 되는 곳에 세운 차는 끌려갈 수 있습니다. 차 주인은 견인비와 보관비를 내야 합니다."}
+{"id": "ko24-hard", "pair": "ko24", "lang": "ko", "label": 1, "text": "환자는 시술 시작 전까지 언제든지 시술에 대한 동의를 철회할 수 있으며, 철회한 경우에도 이후의 진료를 받을 권리는 침해되지 않습니다."}
+{"id": "ko24-plain", "pair": "ko24", "lang": "ko", "label": 0, "text": "환자는 시술이 시작되기 전까지 언제든지 하지 않겠다고 말할 수 있습니다. 그래도 나중에 진료를 받을 권리는 그대로입니다."}
+{"id": "ko25-hard", "pair": "ko25", "lang": "ko", "label": 1, "text": "아동이 14세 미만인 경우에는 법정대리인의 동의를 받아야 회원으로 가입할 수 있습니다."}
+{"id": "ko25-plain", "pair": "ko25", "lang": "ko", "label": 0, "text": "14세 미만인 아이는 부모님이 동의해야 가입할 수 있습니다."}
+{"id": "ko26-hard", "pair": "ko26", "lang": "ko", "label": 1, "text": "공사로 인하여 소음 및 진동이 발생할 수 있으니 주민 여러분의 너른 양해를 구합니다."}
+{"id": "ko26-plain", "pair": "ko26", "lang": "ko", "label": 0, "text": "공사 때문에 소리와 흔들림이 생길 수 있습니다. 양해 부탁드립니다."}
+{"id": "ko27-hard", "pair": "ko27", "lang": "ko", "label": 1, "text": "수수료는 현금 또는 카드로 납부할 수 있으며, 수수료를 납부하지 않은 경우에는 신청이 접수되지 않습니다."}
+{"id": "ko27-plain", "pair": "ko27", "lang": "ko", "label": 0, "text": "수수료는 현금이나 카드로 낼 수 있습니다. 수수료를 내지 않으면 신청이 접수되지 않습니다."}
+{"id": "ko28-hard", "pair": "ko28", "lang": "ko", "label": 1, "text": "안전수칙을 준수하지 않아 발생한 사고에 대하여는 회사가 책임을 지지 않습니다."}
+{"id": "ko28-plain", "pair": "ko28", "lang": "ko", "label": 0, "text": "안전 규칙을 지키지 않아 생긴 사고는 회사가 책임지지 않습니다."}
+{"id": "ko29-hard", "pair": "ko29", "lang": "ko", "label": 1, "text": "주민투표권을 행사하고자 하는 주민은 투표일 전일까지 주민센터에서 투표소를 확인하시기 바랍니다."}
+{"id": "ko29-plain", "pair": "ko29", "lang": "ko", "label": 0, "text": "투표하려는 주민은 투표 전날까지 주민센터에서 투표소를 확인하세요."}
+{"id": "ko30-hard", "pair": "ko30", "lang": "ko", "label": 1, "text": "이용자는 언제든지 회원 탈퇴를 요청할 수 있으며, 회사는 요청을 받은 날로부터 10일 이내에 개인정보를 파기하여야 합니다."}
+{"id": "ko30-plain", "pair": "ko30", "lang": "ko", "label": 0, "text": "이용자는 언제든지 탈퇴를 요구할 수 있습니다. 회사는 요구를 받은 날부터 10일 안에 개인정보를 지워야 합니다."}

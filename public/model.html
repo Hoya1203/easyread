@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model card — EasyRead</title>
+  <meta name="description" content="Model card for EasyRead's on-device plain-language difficulty classifier: features, training data, cross-validation metrics, limitations and how to retrain.">
+  <meta name="theme-color" content="#F4EFE3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1B16'/%3E%3Crect x='6' y='8' width='14' height='3' rx='1.5' fill='%23F4EFE3'/%3E%3Crect x='6' y='14' width='20' height='3' rx='1.5' fill='%23F4EFE3'/%3E%3Crect x='6' y='20' width='12' height='4' rx='1.5' fill='%23F0C24B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="EasyRead home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="9" fill="#1D1B16"/><rect x="6" y="8" width="14" height="3" rx="1.5" fill="#F4EFE3"/><rect x="6" y="14" width="20" height="3" rx="1.5" fill="#F4EFE3"/><rect x="6" y="20" width="12" height="4" rx="1.5" fill="#F0C24B"/></svg>
+        </span>
+        <span class="brand-name">EasyRead</span>
+        <span class="brand-tag">plain-language checker</span>
+      </a>
+      <nav class="topnav" aria-label="Site">
+        <a href="./">Checker</a>
+        <a href="./model.html">Model card</a>
+        <a class="nav-hide-mobile" href="https://github.com/Hoya1203/easyread" target="_blank" rel="noopener">GitHub</a>
+        <span class="nav-pill">12 days of AI</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc" id="model-card">
+    <p class="kicker" style="font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 8px">Model card</p>
+    <h1>EasyRead difficulty classifier</h1>
+    <p class="lead">A bilingual (English + Korean) logistic-regression model that estimates, for each sentence, how likely it is to use official, hard-to-read wording. It runs entirely in the browser as plain JavaScript — there is no server, no API key and no network request.</p>
+
+    <div class="callout">
+      <strong>In one line:</strong> <code>score = 100 × sigmoid(b + Σ wᵢ · (xᵢ − μᵢ) / σᵢ)</code> over eight linguistic features, with weights learned from 120 labelled sentences (60 officialese, 60 plain rewrites; 60 English, 60 Korean).
+    </div>
+
+    <h2>Intended use</h2>
+    <ul>
+      <li>Highlighting sentences in notices, policies, terms and insurance clauses that a general reader is likely to find hard.</li>
+      <li>Explaining <em>why</em> a sentence scores high (per-feature contributions) and suggesting plain-language rewrites from a curated glossary.</li>
+      <li>Education: showing writers how officialese accumulates (long sentences, legal terms, passives, nominalisations).</li>
+    </ul>
+    <h3>Not intended for</h3>
+    <ul>
+      <li>Legal, medical or financial advice, or a substitute for a human editor.</li>
+      <li>Measuring a reader's ability; the score describes the <em>text</em>, not the person.</li>
+      <li>Languages other than English and Korean, or poetry, fiction and conversational text.</li>
+    </ul>
+
+    <h2>Results</h2>
+    <div class="metric-grid" id="metrics"></div>
+    <p class="note" id="metrics-note"></p>
+    <table id="cv-table" aria-label="Cross-validation metrics"></table>
+
+    <h2>Features and weights</h2>
+    <p>Features are computed per sentence and standardised with the training mean and standard deviation (stored in <code>public/model.json</code>). A positive weight pushes the score up; the bar length matches the weight.</p>
+    <table id="weights-table" aria-label="Feature weights"></table>
+
+    <h2>Training data</h2>
+    <p id="data-summary"></p>
+    <p>Every pair is one sentence written in real-world official style and its plain-language rewrite (for example, “Pursuant to Section 14.2 … shall submit” ↔ “Under Section 14.2 … can apply”). The full labelled data is public in the repository: <code>tools/dataset.jsonl</code> and <code>tools/probe.jsonl</code>.</p>
+    <p>Labels were assigned by the author (single annotator). The probe set contains 18 sentences from the four demo documents plus plain everyday sentences, held out from training.</p>
+
+    <h2>How it was trained and evaluated</h2>
+    <pre>node tools/extract_features.mjs     # runs the browser's own feature code on the dataset
+python3 tools/train_model.py        # 5-fold grouped CV + final fit, writes public/src/model.js</pre>
+    <ul>
+      <li><strong>Grouped 5-fold cross-validation</strong> — an official sentence and its plain rewrite always sit in the same fold, and the feature scaler is fitted inside each fold, so scores measure generalisation to unseen sentence pairs.</li>
+      <li><strong>Pairwise ordering</strong> — for each of the 60 hard/plain pairs, does the model give the hard sentence a higher score than its plain rewrite?</li>
+      <li><strong>Final model</strong> — logistic regression (L2 = <span id="l2"></span>, full-batch gradient descent, 6,000 steps) fitted on all 120 sentences.</li>
+    </ul>
+
+    <h2>Limitations and ethics</h2>
+    <ul>
+      <li>Small, author-written dataset: 120 training sentences cannot cover every document type. Scores near the 50 boundary should be read as “check this sentence”, not as a verdict.</li>
+      <li>The classifier learns the surface markers of officialese (our glossary of legal terms, passives, nominalisations, length). A long sentence with no dictionary term can still score high, but the rewriter will honestly say “no rule applies”.</li>
+      <li>Rewrites are rule-based and can sound mechanical; Korean particle changes may need a human pass. Every suggestion lists the rules it applied.</li>
+      <li>Flesch–Kincaid (shown for English as a familiar secondary number) is itself a heuristic; Korean has no standard grade level, so only the model score is shown for Korean.</li>
+      <li>No text or score is sent anywhere: the model file, glossary and rewriter are static assets loaded once from the same site.</li>
+      <li>Accessibility: high-contrast text, keyboard-operable controls, semantic list structure, respects <code>prefers-reduced-motion</code>, screen-reader labels on every control.</li>
+    </ul>
+
+    <h2>Version</h2>
+    <p id="version-line"></p>
+    <p><a href="./">← Back to the checker</a></p>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>EasyRead — built for <a href="https://12-days-of-ai.devpost.com/" target="_blank" rel="noopener">12 days of AI</a> (AI for People · accessibility), December 2026.</span>
+      <span>Runs entirely in your browser · MIT licence · <a href="https://github.com/Hoya1203/easyread" target="_blank" rel="noopener">github.com/Hoya1203/easyread</a></span>
+    </div>
+  </footer>
+
+  <script type="module">
+    const LABELS = {
+      length: ['Long sentence', 'Sentence length, per 10 words (EN) or 10 eojeol (KO)'],
+      longWord: ['Long words', 'Share of 3+ syllable words (EN) or 5+ character eojeol (KO)'],
+      jargon: ['Legal / official wording', 'Glossary matches per 100 words'],
+      passive: ['Passive voice', 'Passive constructions per 100 words'],
+      nominal: ['Noun-heavy wording', 'Nominalisations per 100 words'],
+      clause: ['Complex clauses', 'Subordinators, relative clauses and complex connectives per 100 words'],
+      negation: ['Negation', 'Negation markers per 100 words'],
+      number: ['Numbers & units', 'Numbers per 100 words'],
+    };
+    const pct = (v) => `${(v * 100).toFixed(1)}%`;
+    const res = await fetch('./model.json');
+    const m = await res.json();
+    const cv = m.metrics.cv5;
+    const cvEn = m.metrics.cv5_en;
+    const cvKo = m.metrics.cv5_ko;
+    const pw = m.metrics.cv5_pairwise;
+    const probe = m.metrics.probe;
+
+    document.getElementById('metrics').innerHTML = `
+      <div class="metric"><b>${pct(cv.accuracy)}</b><span>5-fold CV accuracy · ${cv.n} sentences</span></div>
+      <div class="metric"><b>${cv.auc.toFixed(3)}</b><span>ROC-AUC (out-of-fold)</span></div>
+      <div class="metric"><b>${pw.correct}/${pw.pairs}</b><span>hard-vs-plain pairs ordered correctly</span></div>
+      <div class="metric"><b>${probe ? `${probe.tp + probe.tn}/${probe.n}` : '—'}</b><span>held-out probe sentences correct</span></div>`;
+    document.getElementById('metrics-note').textContent =
+      `Out-of-fold predictions: ${cv.tp} true positives, ${cv.fp} false positives, ${cv.fn} false negatives, ${cv.tn} true negatives. ` +
+      `Held-out probe: accuracy ${probe ? pct(probe.accuracy) : '—'}, ROC-AUC ${probe ? probe.auc.toFixed(3) : '—'}. ` +
+      `Training fit (for reference only): accuracy ${pct(m.metrics.train_fit.accuracy)}.`;
+
+    const rows = [
+      ['All sentences', cv.accuracy, cv.precision, cv.recall, cv.f1, cv.auc],
+      ['English only', cvEn.accuracy, cvEn.precision, cvEn.recall, cvEn.f1, cvEn.auc],
+      ['Korean only', cvKo.accuracy, cvKo.precision, cvKo.recall, cvKo.f1, cvKo.auc],
+    ];
+    document.getElementById('cv-table').innerHTML =
+      `<thead><tr><th>5-fold CV</th><th class="num">Accuracy</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th><th class="num">ROC-AUC</th></tr></thead><tbody>` +
+      rows.map((r) => `<tr><td>${r[0]}</td>${r.slice(1).map((v) => `<td class="num">${Number(v).toFixed(3)}</td>`).join('')}</tr>`).join('') +
+      `</tbody>`;
+
+    const maxW = Math.max(...m.weights.map(Math.abs));
+    document.getElementById('weights-table').innerHTML =
+      `<thead><tr><th>Feature</th><th>What it counts</th><th class="num">Weight</th></tr></thead><tbody>` +
+      m.features.map((f, i) => {
+        const [name, desc] = LABELS[f] || [f, ''];
+        const w = m.weights[i];
+        const barW = Math.round((Math.abs(w) / maxW) * 90) + 6;
+        return `<tr><td><strong>${name}</strong></td><td>${desc}</td><td class="num"><span class="weight-bar" style="width:${barW}px"></span>${w >= 0 ? '+' : ''}${w.toFixed(3)}</td></tr>`;
+      }).join('') +
+      `<tr><td><strong>Bias (intercept)</strong></td><td>Base tendency toward “hard”</td><td class="num">${m.bias >= 0 ? '+' : ''}${m.bias.toFixed(3)}</td></tr></tbody>`;
+
+    document.getElementById('data-summary').textContent =
+      `Training set: ${m.trainedOn.sentences} sentences — ${m.trainedOn.en} English and ${m.trainedOn.ko} Korean — arranged as ${m.trainedOn.pairs} official→plain pairs (half labelled “hard”, half “plain”).`;
+    document.getElementById('l2').textContent = String(m.l2);
+    document.getElementById('version-line').textContent =
+      `Model v${m.version} (${m.type}, ${m.language}) · trained ${m.trainedAt} · scaler mean [${m.scaler.mean.map((v) => v.toFixed(2)).join(', ')}] · std [${m.scaler.std.map((v) => v.toFixed(2)).join(', ')}]`;
+  </script>
+</body>
+</html>

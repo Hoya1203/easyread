@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyRead — official documents, in plain language</title>
+  <meta name="description" content="Paste a notice, policy, or insurance clause. EasyRead scores every sentence for reading difficulty, explains why it is hard, and suggests a plainer rewrite — all inside your browser, with no account and no upload.">
+  <meta name="theme-color" content="#F4EFE3">
+  <meta property="og:title" content="EasyRead — official documents, in plain language">
+  <meta property="og:description" content="Sentence-by-sentence difficulty scores, plain-language rewrites and a glossary for English and Korean documents. Runs on-device in your browser.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231D1B16'/%3E%3Crect x='6' y='8' width='14' height='3' rx='1.5' fill='%23F4EFE3'/%3E%3Crect x='6' y='14' width='20' height='3' rx='1.5' fill='%23F4EFE3'/%3E%3Crect x='6' y='20' width='12' height='4' rx='1.5' fill='%23F0C24B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#desk">Skip to the checker</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./" aria-label="EasyRead home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="32" height="32"><rect width="32" height="32" rx="9" fill="#1D1B16"/><rect x="6" y="8" width="14" height="3" rx="1.5" fill="#F4EFE3"/><rect x="6" y="14" width="20" height="3" rx="1.5" fill="#F4EFE3"/><rect x="6" y="20" width="12" height="4" rx="1.5" fill="#F0C24B"/></svg>
+        </span>
+        <span class="brand-name">EasyRead</span>
+        <span class="brand-tag">plain-language checker</span>
+      </a>
+      <nav class="topnav" aria-label="Site">
+        <a class="nav-hide-mobile" href="#how">How it works</a>
+        <a href="./model.html">Model card</a>
+        <a class="nav-hide-mobile" href="https://github.com/Hoya1203/easyread" target="_blank" rel="noopener">GitHub</a>
+        <span class="nav-pill">12 days of AI</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" aria-labelledby="intro-title">
+      <div>
+        <p class="kicker">12 days of AI · AI for People — accessibility</p>
+        <h1 id="intro-title">Official documents, <em>in plain language.</em></h1>
+        <p class="intro-sub">Paste a notice, a privacy policy or an insurance clause. EasyRead scores every sentence for reading difficulty, shows you <strong>why</strong> it is hard, and suggests a plainer rewrite — in English and Korean, right in your browser.</p>
+      </div>
+      <ul class="intro-facts">
+        <li><b>On-device</b><span>A trained classifier + 130-term glossary run in your tab. Nothing you paste leaves your browser.</span></li>
+        <li><b>Bilingual</b><span>English and Korean officialese, side by side — same model, same glossary, same score scale.</span></li>
+        <li><b>Read aloud</b><span>Tap ▶ to hear any sentence or the whole plain version with your browser's voice.</span></li>
+      </ul>
+    </section>
+
+    <section class="desk" id="desk" aria-label="Plain-language checker">
+      <aside class="doc-panel" aria-label="Document">
+        <span class="samples-label" id="samples-label">Try a sample</span>
+        <div class="samples" role="group" aria-labelledby="samples-label" id="sample-chips"></div>
+
+        <label class="field-label" for="doc-input">Your document</label>
+        <textarea id="doc-input" spellcheck="false" aria-describedby="doc-hint" placeholder="Paste a notice, policy, terms or insurance clause here…"></textarea>
+        <p class="note" id="doc-hint" hidden>Type or paste any text — EasyRead checks it as you type.</p>
+
+        <div class="doc-bar">
+          <select id="lang-select" aria-label="Document language">
+            <option value="auto">Language: auto</option>
+            <option value="en">English</option>
+            <option value="ko">한국어</option>
+          </select>
+          <button type="button" class="btn" id="clear-btn">Clear</button>
+          <span class="spacer"></span>
+          <button type="button" class="btn btn-solid" id="analyze-btn">Check document</button>
+        </div>
+
+        <div id="summary" class="summary" aria-live="polite" hidden></div>
+      </aside>
+
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-head">
+          <h2 id="results-title">Sentence by sentence</h2>
+          <div class="results-tools">
+            <button type="button" class="btn" id="plain-btn" aria-pressed="false" title="Show all suggested rewrites as one plain-language document">Plain version</button>
+            <button type="button" class="btn" id="copy-btn" title="Copy the plain-language version">Copy plain text</button>
+            <button type="button" class="btn" id="download-btn" title="Download the plain-language version as a .txt file">Download .txt</button>
+          </div>
+        </div>
+
+        <div class="legend" aria-hidden="true">
+          <span><span class="dot" style="background:var(--band-easy)"></span>Plain</span>
+          <span><span class="dot" style="background:var(--band-moderate)"></span>Mostly clear</span>
+          <span><span class="dot" style="background:var(--band-hard)"></span>Hard</span>
+          <span><span class="dot" style="background:var(--band-very)"></span>Very hard</span>
+          <span>· dotted <span class="term-sample">terms</span> — tap for a plain word and why</span>
+        </div>
+
+        <div id="plain-panel" class="plain-panel" hidden></div>
+
+        <div id="translation-bar" class="legend" hidden>
+          <label><input type="checkbox" id="translation-toggle"> Show English translations of the Korean sample</label>
+        </div>
+
+        <ol id="sentence-list" class="sentence-list"></ol>
+        <div id="empty-state" class="empty-state" hidden>Paste a document or pick a sample to see its sentence-by-sentence analysis.</div>
+        <p class="results-foot">Suggestions are automatic and rule-based — they can be imperfect. Use your judgment before you send or sign a document.</p>
+      </section>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <p class="how-sub">EasyRead is a small, explainable on-device language model — not a chatbot. A logistic-regression classifier reads eight linguistic features of every sentence; a curated glossary supplies both the explanations and the rewrites.</p>
+      <div class="how-grid">
+        <article class="how-card">
+          <span class="num">01 · SCORE</span>
+          <h3>Eight features, one probability</h3>
+          <p>Sentence length, heavy words, legal wording, passive voice, noun-heavy style, complex clauses, negation and numbers. Each is scaled and weighted; the output is the chance that a sentence uses hard official wording (0–100).</p>
+        </article>
+        <article class="how-card">
+          <span class="num">02 · EXPLAIN</span>
+          <h3>Why is this sentence hard?</h3>
+          <p>Open “Why this score?” on any sentence to see each feature's contribution in logit points — for example “legal wording +4.1 · long words +1.2”. Nothing is a black box.</p>
+        </article>
+        <article class="how-card">
+          <span class="num">03 · REWRITE</span>
+          <h3>Plain-language dictionary</h3>
+          <p>“Shall” becomes “must”, “pursuant to” becomes “under”, “~하여 주시기 바랍니다” becomes “~해 주세요”. Long sentences are split where it is safe. Every change is listed as a rule chip under the suggestion.</p>
+        </article>
+        <article class="how-card">
+          <span class="num">04 · LISTEN</span>
+          <h3>Read it aloud</h3>
+          <p>The browser's built-in speech engine reads the plain version, or any single sentence, at the reader's own pace — for readers who find long official text hard to decode.</p>
+        </article>
+      </div>
+      <div class="how-stats" id="how-stats">
+        <span><b>120</b> labelled sentences (60 EN + 60 KO)</span>
+        <span><b>96.7%</b> 5-fold cross-validation accuracy</span>
+        <span><b>0.988</b> ROC-AUC</span>
+        <span><b>60/60</b> hard-vs-plain pairs ordered correctly</span>
+        <span><b>16/16</b> held-out probe sentences</span>
+      </div>
+      <p class="note">Full details, weights and limitations: <a href="./model.html">model card</a> · source: <a href="https://github.com/Hoya1203/easyread" target="_blank" rel="noopener">github.com/Hoya1203/easyread</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>EasyRead — built for <a href="https://12-days-of-ai.devpost.com/" target="_blank" rel="noopener">12 days of AI</a> (AI for People · accessibility), December 2026.</span>
+      <span>Runs entirely in your browser · MIT licence · <a href="./model.html">Model card</a></span>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="dialog" aria-live="polite" hidden></div>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "easyread",
+  "version": "1.0.0",
+  "description": "EasyRead — score official documents sentence by sentence for reading difficulty, explain why they are hard, and suggest plain-language rewrites in English and Korean. On-device, no API keys.",
+  "type": "module",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "train": "node tools/extract_features.mjs && python3 tools/train_model.py",
+    "e2e": "python3 e2e/e2e.py",
+    "serve": "node tools/serve.mjs 4173"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
