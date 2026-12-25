@@ -15,7 +15,12 @@
 - **Built with:** javascript · html · css3 · web · accessibility · korean · nlp · machine-learning · logistic-regression · cloudflare-pages · playwright · nodejs · speech-synthesis · github
 - **Try it out links:** https://easyread-5v2.pages.dev · https://github.com/Hoya1203/easyread
 - **Verification:** 81/81 unit tests (`node --test`); 82/82 Playwright checks on local *and* live URL; zero console errors; zero third-party requests
-- **Submitted:** (see below)
+- **Submitted:** ✅ **2026-12-25 15:50 KST** — "Project submitted!", 5/5 steps, project id `1365580`, editable until 2027-01-14 14:45 KST
+  - Public project page: https://devpost.com/software/easyread-plain-language-for-official-documents
+  - Manage: https://devpost.com/submit-to/32296-12-days-of-ai/manage/submissions/1365580-easyread-plain-language-for-official-documents/project-overview
+  - Category selected via *Sponsor / Special Prizes*: **AI for People — First Place** + **AI for People — Second Place** (both selected)
+  - Team: solo (주호 이 @leejh12031203)
+- **Evidence screenshots:** `downloads/hackathon-12days-20261225/devpost-submitted-2026-12-25.png`, `devpost-manage-submitted-2026-12-25.png`, `youtube-published-2026-12-25.png`, `easyread-demo-3m27s.mp4`
 
 ## Reproduce
 
